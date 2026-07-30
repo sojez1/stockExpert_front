@@ -1,10 +1,12 @@
+import { Link } from "react-router-dom";
+
 
 
 export default function MenuNavigation() {
   return (
     <nav>
         <ul>
-            <li></li>
+            <li><Link to={"/authentication/login"}>Login</Link></li>
             <li></li>
         </ul>
         <ul>

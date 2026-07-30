@@ -3,11 +3,11 @@ import axios from "axios";
 const refreshTokenUrl = "";
 
 export const publicAxios = axios.create({
-    baseURL:"http:localhost:8180/stock-expert"
+    baseURL:"http://localhost:8180/stock-expert"
 })
 
 export const privateAxios = axios.create({
-    baseURL:"http:localhost:8180/stock-expert",
+    baseURL:"http://localhost:8180/stock-expert",
     withCredentials: true
 })
 
