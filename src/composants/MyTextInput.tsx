@@ -9,10 +9,11 @@ type inputData = {
     pattern?: string,
     placeholder?:string,
     required?:boolean;
+    className?:string;
 
 }
 
-export default function MyTextInput({label, type="text", name, value, onValueChange, pattern, placeholder, required=false}:inputData) {
+export default function MyTextInput({label, type="text", name, value, onValueChange, pattern, placeholder, required=false, className="form-control"}:inputData) {
    const inputId = useId();
     return (
         <div className="form-floating mb-3 flex-fill">
@@ -26,7 +27,7 @@ export default function MyTextInput({label, type="text", name, value, onValueCha
                 required = {required}
                 pattern={pattern}
                 placeholder={placeholder}
-                className="form-control"
+                className={className}
             />
             <label htmlFor={inputId} className="form-label">{label} {required && <span className="text text-danger">*</span>}</label>
             
